@@ -30,7 +30,6 @@ export default function ContactItem({ contact }) {
   );
 }
 
-const size = 50;
 
 const styles = StyleSheet.create({
   card: {
@@ -45,9 +44,9 @@ const styles = StyleSheet.create({
     borderColor: colors.accent,
   },
   avatar: {
-    width: size,
-    height: size,
-    borderRadius: size / 2,
+    width: 50,
+    height: 50,
+    borderRadius: 50 / 2,
     borderWidth: 1,
     borderColor: colors.accent,
   },

@@ -22,8 +22,6 @@ export default function ContactDetail() {
     router.replace("/");
   };
 
-
-
   return (
     <View style={styles.container}>
       <View style={styles.avatarContainer}>
@@ -79,8 +77,6 @@ export default function ContactDetail() {
   );
 }
 
-const size = 90;
-
 const styles = StyleSheet.create({
   container: {
     flex: 1,
@@ -103,9 +99,9 @@ const styles = StyleSheet.create({
     marginBottom: 32,
   },
   avatar: {
-    width: size,
-    height: size,
-    borderRadius: size / 2,
+    width: 90,
+    height: 90,
+    borderRadius: 90 / 2,
     borderWidth: 1,
     borderColor: colors.accent,
   },

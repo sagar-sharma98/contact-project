@@ -48,17 +48,15 @@ export default function AvatarPicker({
   );
 }
 
-const size = 120;
-
 const styles = StyleSheet.create({
   container: {
     alignSelf: "center",
     marginVertical: 24,
   },
   avatarWrapper: {
-    width: size,
-    height: size,
-    borderRadius: size / 2,
+    width: 120,
+    height: 120,
+    borderRadius: 120 / 2,
     backgroundColor: colors.white,
     borderWidth: 2,
     borderColor: colors.accent,
@@ -66,9 +64,9 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   avatar: {
-    width: size,
-    height: size,
-    borderRadius: size / 2,
+    width: 120,
+    height: 120,
+    borderRadius: 120 / 2,
   },
   camera: {
     position: "absolute",
