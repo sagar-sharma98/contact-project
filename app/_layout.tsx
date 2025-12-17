@@ -1,24 +1,33 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
-
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
+import { colors } from "@/constants/theme";
+import { Stack } from "expo-router";
 
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
-
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <Stack
+      screenOptions={{
+        headerStyle: {
+          backgroundColor: colors.background,
+        },
+        headerTitleStyle: {
+          color: colors.textPrimary,
+          fontWeight: "600",
+        },
+        headerTintColor: colors.primary,
+        headerTitleAlign: "center",
+      }}
+    >
+      <Stack.Screen name="index" options={{ title: "Contacts" }} />
+
+      <Stack.Screen name="add" options={{ title: "Add Contact" }} />
+
+      <Stack.Screen name="search" options={{ title: "Search" }} />
+
+      <Stack.Screen
+        name="details/[id]"
+        options={{ title: "Contact Details" }}
+      />
+
+      <Stack.Screen name="edit/[id]" options={{ title: "Edit Contact" }} />
+    </Stack>
   );
 }
